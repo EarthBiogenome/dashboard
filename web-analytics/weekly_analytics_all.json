@@ -1,14 +1,14 @@
 {
   "metadata": {
     "description": "Consolidated weekly web analytics data for EBP Dashboard",
-    "total_weeks": 67,
+    "total_weeks": 68,
     "date_range": {
       "first_week": "2025-W01",
-      "last_week": "2026-W45",
+      "last_week": "2026-W46",
       "first_collection": "2025-12-29",
-      "last_collection": "2026-11-02"
+      "last_collection": "2026-11-09"
     },
-    "last_updated": "2026-11-09T09:30:58.215549+00:00"
+    "last_updated": "2026-11-16T09:19:39.499458+00:00"
   },
   "weeks": [
     {
@@ -5536,6 +5536,36 @@
         "period": "2026-11-02 to 2026-11-02",
         "days_of_data": 7,
         "engagement_quality": "Low"
+      }
+    },
+    {
+      "collection_info": {
+        "week": "2026-W46",
+        "collection_date": "2026-11-09",
+        "week_start": "2026-11-09",
+        "collected_at": "2026-11-16T09:19:39.498327+00:00",
+        "property_id": "498012997",
+        "website_url": "https://earthbiogenome.github.io/dashboard"
+      },
+      "weekly_metrics": {
+        "sessions": 37,
+        "total_users": 23,
+        "new_users": 14,
+        "screen_page_views": 35,
+        "avg_bounce_rate": 0.32760942760942763,
+        "avg_session_duration": 360.68609171797135,
+        "avg_engagement_rate": 0.6723905723905723,
+        "countries_reached": 10,
+        "days_collected": 6
+      },
+      "raw_data": {
+        "overview_data": [],
+        "geographic_data": []
+      },
+      "summary": {
+        "period": "2026-11-09 to 2026-11-09",
+        "days_of_data": 6,
+        "engagement_quality": "Medium"
       }
     }
   ]
